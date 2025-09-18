@@ -1,7 +1,7 @@
 import { PayloadAction, createAsyncThunk, createSlice } from '@reduxjs/toolkit';
 import { RootState } from '..';
 import { shallowEqual, useSelector } from 'react-redux';
-import { api } from '../../lib/axios';
+
 
 interface Lesson {
   id: string;
@@ -100,10 +100,22 @@ const initialState: PlayerState = {
 };
 
 // Async thunk to load course data from API
-export const loadCourse = createAsyncThunk('player/load', async () => {
-  const response = await api.get('courses/1');
-  return response.data;
-});
+export const loadCourse = createAsyncThunk<Course>(
+  'player/load',
+  async (_, thunkAPI) => {
+    try {
+      const response = await fetch('/server.json');
+      if (!response.ok) {
+        throw new Error('Failed to fetch course data');
+      }
+      const data = await response.json();
+      return data.courses[0]; // assuming you want the first course
+    } catch (error: any) {
+      return thunkAPI.rejectWithValue(error.message);
+    }
+  }
+);
+
 
 
 
