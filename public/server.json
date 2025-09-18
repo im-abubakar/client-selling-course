@@ -1,0 +1,69 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "modules": [
+        {
+          "id": 1,
+          "title": "Getting Started with React",
+          "lessons": [
+            {
+              "id": "Jai8w6K_GnY",
+              "title": "Learning React",
+              "duration": "09:12",
+              "description": "Introduction to React, understanding components, JSX syntax, and how React works under the hood."
+            },
+            {
+              "id": "w-DW4DhDfcw",
+              "title": "Learning React I",
+              "duration": "06:33",
+              "description": "Deep dive into functional components, props, and state management basics."
+            },
+            {
+              "id": "goipXUJCslU",
+              "title": "Learning React II",
+              "duration": "10:05",
+              "description": "Handling events, working with lists, and conditional rendering in React."
+            },
+            {
+              "id": "_6kxwm6x9wE",
+              "title": "Learning React III",
+              "duration": "10:12",
+              "description": "Understanding component lifecycle, hooks like useState and useEffect, and best practices."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Application Structure",
+          "lessons": [
+            {
+              "id": "cbSHUVSUFgY",
+              "title": "Application Structure",
+              "duration": "09:12",
+              "description": "Overview of a React project structure, folder organization, and setting up a development environment."
+            },
+            {
+              "id": "EbFA4RQrc0w",
+              "title": "Application Structure I",
+              "duration": "06:33",
+              "description": "Breaking down components, creating reusable pieces, and organizing styles."
+            },
+            {
+              "id": "YVI-q3idGiM",
+              "title": "Application Structure II",
+              "duration": "10:05",
+              "description": "Routing with React Router, creating navigable pages, and passing data between routes."
+            },
+            {
+              "id": "EbFA4RQrc0w",
+              "title": "Application Structure III",
+              "duration": "10:12",
+              "description": "Managing global state, integrating APIs, and preparing the app for deployment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
